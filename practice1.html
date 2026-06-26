@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Welcome To The Beautiful Place</h1>
+    <p id="sun">pratibha patil</p>
+    <script>
+        var element = document.getElementById("sun");
+        element.textContent = "Hello,world";
+        var newElement = document.createElement("p");
+        newElement.textContent = "This is very beautiful image in our world!"
+        document.body.appendChild(newElement);
+
+        var anotherElement = document.createElement("img");
+
+        anotherElement.src ="img1.jpg";
+        anotherElement.alt = "A beautiful Image";
+        document.body.insertBefore(anotherElement,newElement);
+    </script>
+</body>
+</html>

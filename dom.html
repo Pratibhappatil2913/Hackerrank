@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            text-align: center;
+            margin-top: 100px;
+        }
+        p{
+            color:rgb(18, 183, 248);
+        }
+        img{
+            width:200px;
+            height:200px;
+
+        }
+    </style>
+</head>
+<body>
+    <p id="demo">Hello</p>
+    <button id="t1" onclick="changeText()">click  button</button>
+    <img id="demo1" src="img11.jpg">
+    
+
+        <script>
+            let name="pratibha";
+            function changeText(){
+            document.getElementById("demo").textContent="Welcome " + name;
+            document.getElementById("demo").style.fontSize="100px;"
+
+            document.getElementById("demo").style.color="Blue";
+            document. getElementById("demo").innerHTML="<b>Welcome "+ name+ "</b>"
+            document.getElementById("t1").style.fontSize="40px";
+            document.getElementById("demo1").src="img1.jpg";
+            }
+        </script>
+</body>
+</html>

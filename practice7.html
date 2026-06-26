@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+   
+    <script>
+         //Arithmatic operater
+        
+        let a = parseFloat(prompt("Enter value for a"));
+        let b = parseFloat(prompt("Enter value for b"));
+        let op =prompt("Enter the operater");
+        if(op== '+'){
+            result = a + b;
+        }
+        else if(op== '-'){
+            result = a -b;
+        }
+        else if (op== '*'){
+            result = a*b;
+        }
+         else if (op == '/'){
+            if(b==0){
+            result = ("Denomenate should not be 0");
+         }
+            else{
+             result = a/b;
+            }
+        }
+        else{
+            console.log("Enter the correct operater");
+        }
+        console.log(result);
+    </script>
+</body>
+</html>

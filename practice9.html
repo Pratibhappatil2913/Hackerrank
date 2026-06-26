@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+   
+    let attempts = 3;
+    let guessedcorrectly = false;
+
+     let secretNumber=parseInt(prompt("Enter the secret number"));
+
+    for (let i =1; i<=attempts; i++){
+        let userNo = parseInt(prompt("Enter your guess:"));
+
+        if(userNo === secretNumber){
+            alert ("User won!");
+            guessedcorrectly = true;
+            break;
+        }else {
+            if (i<attempts){
+                alert("Wrong guess! try again.");
+            }
+        }
+    }
+    if (! guessedcorrectly){
+        alert ("user lost the game");
+    }
+    </script>
+</body>
+</html>

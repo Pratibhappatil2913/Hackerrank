@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <style>
+        *{
+            background-color: antiquewhite;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        button{
+            color:black;
+            padding: 9px;
+            margin:10px;
+            background-color: rgb(207, 118, 176);
+        }
+    </style>
+</head>
+<body>
+    <h1> JQuery Examples </h1>
+    <h2> Learning Selectors And Actions</h2>
+
+    <p>This is pratibha</p>
+    <p>This is Pratiksha</p>
+    <p>This is prajwal </p>
+
+    <button id="hideBtn"> Hide Paragraph</button>
+    <button id="showBtn"> show Paragraph</button>
+    <button id="toggleBtn"> toggle Paragraph</button>
+    <button id="colorBtn">change heading color</button>
+
+    <script>
+        $(document).ready(function(){
+
+            $("#hideBtn").click(function(){
+            $("p").hide();
+        });
+
+            $("#showBtn").click(function(){
+                $("p").show();
+            });
+
+            $("#toggleBtn").click(function(){
+                $("p").toggle();
+            });
+
+            $("#colorBtn").click(function(){
+                $("h1,h2").css("color" ,"blue");
+            });
+                });
+    </script>
+    
+</body>
+</html>

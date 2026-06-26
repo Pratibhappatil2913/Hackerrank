@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="myform">
+        Name:
+        <input type="text" id="name" required="name">
+        <span id="nameError"></span>
+
+        Email:
+        <input type="email" id="email" required="email">
+        <span id="EmailError"></span>
+
+        Password:
+        <input type="password" id="password" required="password"> 
+        <span id="PasswordError"></span>
+
+        Mobile Number:
+        <input type="number" id="mobile" required="Mobile">
+        <span id="MobileError"></span>
+
+        <input type="Submit" value="submit">
+
+        <div class="output" id="result"></div>
+
+        <script>
+
+            document.getElementById("myform").addEventListener("submit",function(Event){
+
+                event.preventDefault();
+
+                let name =  document.getElementById("name").value;
+                let email = document.getElementById("email").value;
+                let password = document.getElementById("password").value;
+                let mobile = document.getElementById("mobile").value;
+
+                let nameRegex = /^[A-Za-z]{3,}$/;
+                let emailRegex = /^[^\s@]+@[^\.[^\s@]+$/;
+            });
+        </script>
+
+    </form>
+</body>
+</html>

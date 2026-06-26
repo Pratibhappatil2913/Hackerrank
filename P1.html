@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var prati= document.createElement("p");
+        prati.textContent = "Don't underastimate the power of pratibha patil.";
+
+        var button=document.createElement("button");
+        button.textContent ="click Me";
+        button.onclick = function(){
+            confirm("Button clicked!");
+        };
+        document.body.appendChild(prati);
+        document.body.appendChild(button);
+    </script>
+</body>
+</html>

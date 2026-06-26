@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .Box1{
+            height:100px;
+            width:100px;
+            margin:30px;
+            background-color: blue;
+            display:inline-block;
+            transition: 2s;
+        }
+
+        .Box1:hover{
+            transform: Skew(20deg);
+            background-color:rgb(177, 50, 71) ;
+        }
+
+        @keyframes move {
+            0%{
+                left: 0px;
+            }
+            100%{
+                left:750px;
+            }
+        }
+
+        .Box2{
+            height: 100px;
+            width: 100px;
+            background: red;
+            margin: 30px;
+            animation: move 5s infinite alternate;
+            position: relative;
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="Box1"></div>
+    <div class="Box2"></div>
+</body>
+</html>

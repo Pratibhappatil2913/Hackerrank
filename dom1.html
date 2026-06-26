@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #btn{
+            font-weight: bold;
+        }
+    </style>
+   
+</head>
+<body>
+    <h1 id="title">Hello</h1>
+    <input type="text" id="name"><br><br>
+    <button id="btn">Click Me</button>
+    
+    <script>
+        let name= "pratibha";
+        let title = 
+        document.getElementById("title");
+        let btn = document.getElementById("btn");
+        let input = 
+        document .getElementById("name");
+
+        btn.onclick =function(){
+            title.textContent= "Welcome "+ name;
+            title.style.color = "blue";
+             this.style.background="pink";
+
+        }
+        input.onfocus= function(){
+            this.style.background="grey";
+        }
+        // input.onblur = function(){
+        //     this.style.background = "skyblue";
+        // }
+        input.onmouseover=function(){
+            this.style.background="Yellow";
+        }
+        input.onmouseout=function(){
+            this.style.background="Blue";
+        }
+        btn.onmouseover= function(){
+            this.style.color="red";
+        }
+
+        btn.onmouseout= function(){
+            this.style.color="Black";
+        }
+       
+    </script>
+</body>
+</html>
